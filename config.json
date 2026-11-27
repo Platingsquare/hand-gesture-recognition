@@ -1,0 +1,4 @@
+{
+  "model_id": "facebook/dinov2-small",
+  "similarity_threshold": 0.35
+}
